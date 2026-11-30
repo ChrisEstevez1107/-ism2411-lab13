@@ -1,6 +1,6 @@
-#1.
-#2.
-#3.
+#1. A boolean filter looks at each row in a DataFrame and returns True or False depending on whether the row meets the condition. You can use this boolean filter to select only the rows that meet the condition.  
+#2. df["revenue"] returs a Series object, which is a one-dimensional array-like object that can hold any data type. You can use this Series object to perform operations on the "revenue" column, such as calculating the mean or sum. While df[["revenue"]] returns a DataFrame object, which is a two-dimensional table of data with rows and columns. You can use this DataFrame object to perform operations on the "revenue" column, such as filtering or grouping by other columns.
+#3. I would choose pandas because they can quickly change large sets of data, and they have a lot of built-in functions for data analysis.
 
 # --- Exercise 1 ---
 import pandas as pd
